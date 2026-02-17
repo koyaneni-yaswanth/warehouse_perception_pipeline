@@ -34,3 +34,4 @@ ros2 launch perception_pipeline full_pipeline.launch.py
 /spatial_tracks  
 /events
 
+# warehouse_perception_pipeline
